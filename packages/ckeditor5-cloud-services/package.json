@@ -14,7 +14,7 @@
   "dependencies": {
     "@ckeditor/ckeditor5-core": "44.3.0",
     "@ckeditor/ckeditor5-utils": "44.3.0",
-    "ckeditor5": "44.3.0"
+    "ckeditor5": "45.2.2"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-dev-utils": "^47.0.0",

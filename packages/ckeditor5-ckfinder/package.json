@@ -18,11 +18,11 @@
     "@ckeditor/ckeditor5-image": "44.3.0",
     "@ckeditor/ckeditor5-ui": "44.3.0",
     "@ckeditor/ckeditor5-utils": "44.3.0",
-    "ckeditor5": "44.3.0"
+    "ckeditor5": "45.2.2"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-adapter-ckfinder": "44.3.0",
-    "@ckeditor/ckeditor5-clipboard": "44.3.0",
+    "@ckeditor/ckeditor5-clipboard": "46.1.1",
     "@ckeditor/ckeditor5-dev-utils": "^47.0.0",
     "@ckeditor/ckeditor5-editor-classic": "44.3.0",
     "@ckeditor/ckeditor5-engine": "44.3.0",

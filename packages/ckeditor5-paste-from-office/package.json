@@ -13,10 +13,10 @@
   "type": "module",
   "main": "src/index.ts",
   "dependencies": {
-    "@ckeditor/ckeditor5-clipboard": "44.3.0",
+    "@ckeditor/ckeditor5-clipboard": "46.1.1",
     "@ckeditor/ckeditor5-core": "44.3.0",
     "@ckeditor/ckeditor5-engine": "44.3.0",
-    "ckeditor5": "44.3.0"
+    "ckeditor5": "45.2.2"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-basic-styles": "44.3.0",

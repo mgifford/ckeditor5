@@ -13,8 +13,8 @@
   "type": "module",
   "main": "src/index.ts",
   "dependencies": {
-    "ckeditor5": "44.3.0",
-    "@ckeditor/ckeditor5-clipboard": "44.3.0",
+    "ckeditor5": "45.2.2",
+    "@ckeditor/ckeditor5-clipboard": "46.1.1",
     "@ckeditor/ckeditor5-core": "44.3.0",
     "@ckeditor/ckeditor5-engine": "44.3.0",
     "@ckeditor/ckeditor5-icons": "0.0.1",
