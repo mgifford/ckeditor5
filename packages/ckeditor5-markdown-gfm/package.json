@@ -18,12 +18,12 @@
   "type": "module",
   "main": "src/index.ts",
   "dependencies": {
-    "@ckeditor/ckeditor5-clipboard": "44.3.0",
+    "@ckeditor/ckeditor5-clipboard": "47.6.0",
     "@ckeditor/ckeditor5-core": "44.3.0",
     "@ckeditor/ckeditor5-engine": "44.3.0",
     "@types/marked": "4.3.2",
     "@types/turndown": "5.0.5",
-    "ckeditor5": "44.3.0",
+    "ckeditor5": "45.2.2",
     "marked": "4.0.12",
     "turndown": "7.2.0",
     "turndown-plugin-gfm": "1.0.2"
