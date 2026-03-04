@@ -19,7 +19,7 @@
     "@ckeditor/ckeditor5-typing": "44.3.0",
     "@ckeditor/ckeditor5-ui": "44.3.0",
     "@ckeditor/ckeditor5-utils": "44.3.0",
-    "ckeditor5": "44.3.0",
+    "ckeditor5": "45.2.2",
     "fuzzysort": "3.1.0",
     "es-toolkit": "1.32.0"
   },
